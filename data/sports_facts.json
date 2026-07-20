@@ -1,0 +1,70 @@
+[
+  {
+    "sport": "Cricket",
+    "fact": "The first official Test cricket match was played in 1877 between Australia and England."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "India won the ICC Cricket World Cup in 1983 under Kapil Dev."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "MS Dhoni captained India to the 2011 ICC Cricket World Cup title."
+  },
+  {
+    "sport": "Cricket",
+    "fact": "Virat Kohli is one of the fastest players to score 13,000 ODI runs."
+  },
+  {
+    "sport": "Football",
+    "fact": "The FIFA World Cup began in 1930 and the first winner was Uruguay."
+  },
+  {
+    "sport": "Football",
+    "fact": "Argentina won the FIFA World Cup in 2022."
+  },
+  {
+    "sport": "Football",
+    "fact": "Pelé won three FIFA World Cups with Brazil."
+  },
+  {
+    "sport": "Football",
+    "fact": "Lionel Messi won the Ballon d'Or eight times."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "India won the Thomas Cup for the first time in 2022."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "P. V. Sindhu won a silver medal at the 2016 Olympics."
+  },
+  {
+    "sport": "Badminton",
+    "fact": "The Thomas Cup is the world men's team badminton championship."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Wimbledon is the oldest tennis tournament in the world."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Novak Djokovic has won multiple Grand Slam titles."
+  },
+  {
+    "sport": "Tennis",
+    "fact": "Rafael Nadal is known as the King of Clay."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "The NBA was founded in 1946."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "Michael Jordan won six NBA championships with the Chicago Bulls."
+  },
+  {
+    "sport": "Basketball",
+    "fact": "Stephen Curry is widely regarded as one of the greatest three-point shooters in NBA history."
+  }
+]

@@ -1,0 +1,7 @@
+streamlit
+chromadb
+ddgs
+google-genai
+python-dotenv
+sentence-transformers
+pandas
